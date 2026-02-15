@@ -16,7 +16,7 @@
 
         <ListBox x:Name="PizzaListBox" SelectionChanged="PizzaListBox_SelectionChanged" Margin="0,0,0,55" ScrollViewer.HorizontalScrollBarVisibility="Disabled" Grid.ColumnSpan="2" d:ItemsSource="{d:SampleData ItemCount=5}">
             <ListBox.Background>
-                <ImageBrush ImageSource="/Pages/кино.jpg" Stretch="UniformToFill"/>
+                <ImageBrush/>
             </ListBox.Background>
             <ListBox.ItemTemplate>
                 <DataTemplate>

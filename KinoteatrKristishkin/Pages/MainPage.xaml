@@ -8,10 +8,14 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="MainPage">
 
-    <Grid Background="#FFE6DFDF">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush/>
+        </Grid.Background>
         <Grid.RowDefinitions>
-            <RowDefinition Height="20*"/>
-            <RowDefinition Height="80*"/>
+            <RowDefinition Height="9*"/>
+            <RowDefinition/>
+            <RowDefinition Height="40*"/>
         </Grid.RowDefinitions>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="20*"/>
@@ -21,17 +25,17 @@
         </Grid.ColumnDefinitions>
 
         <ComboBox x:Name="ComboBox_Sort" VerticalContentAlignment="Center"
-              Height="35" Width="125" Margin="5" SelectionChanged="SortByCB_SelectionChanged"/>
-        <TextBlock Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Right" TextAlignment="Right" Margin="5" FontSize="18" Width="200" Height="30" Text="Поиск:"></TextBlock>
-        <TextBox x:Name="TextBox_Search" Grid.Column="2" VerticalContentAlignment="Center" HorizontalAlignment="Left" Height="30" Width="200" TextChanged="TextBox_Search_TextChanged"/>
+              Height="35" Width="125" Margin="23,28,23,19" SelectionChanged="SortByCB_SelectionChanged"/>
+        <TextBlock VerticalAlignment="Top" HorizontalAlignment="Right" TextAlignment="Right" Margin="0,30,5,0" FontSize="18" Width="200" Height="30" Text="Поиск:" Grid.ColumnSpan="2"/>
+        <TextBox x:Name="TextBox_Search" Grid.Column="1" VerticalContentAlignment="Center" HorizontalAlignment="Left" Height="30" Width="200" TextChanged="TextBox_Search_TextChanged" Grid.ColumnSpan="2" Margin="200,30,0,21"/>
 
-        <Button Grid.Column="4" Margin="20" Content="Аккаунт" Click="Profile_Click"></Button>
+        <Button Grid.Column="3" Margin="20,20,20,11" Content="Аккаунт" Click="Profile_Click"></Button>
 
         <ListBox x:Name="ListBox_FilmsCatalog" SelectionChanged="FilmsLB_SelectionChanged"
-             Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="4"
+             Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="4"
              ScrollViewer.HorizontalScrollBarVisibility="Disabled" d:ItemsSource="{d:SampleData ItemCount=5}">
             <ListBox.Background>
-                <ImageBrush ImageSource="/Pages/кино.jpg"/>
+                <ImageBrush/>
             </ListBox.Background>
             <ListBox.ItemTemplate>
                 <DataTemplate>

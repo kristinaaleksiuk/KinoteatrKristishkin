@@ -10,7 +10,7 @@
 
     <Grid>
         <Grid.Background>
-            <ImageBrush ImageSource="/Pages/кино.jpg"/>
+            <ImageBrush/>
         </Grid.Background>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="80*"/>
