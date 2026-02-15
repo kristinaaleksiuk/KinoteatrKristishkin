@@ -73,5 +73,16 @@ namespace KinoteatrKristishkin.Pages
                 NavigationService.Navigate(new EnterPage());
             }
         }
+
+        private void ListBox_FilmsCatalog_MouseDoubleClick(object sender, MouseButtonEventArgs e)
+        {
+            Film item = ListBox_FilmsCatalog.SelectedItem as Film;
+            
+            if (item != null)
+            {
+                
+                NavigationService.Navigate(new FilmPage(item));
+            }
+        }
     }
 }

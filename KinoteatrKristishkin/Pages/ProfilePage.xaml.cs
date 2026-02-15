@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace KinoteatrKristishkin.Pages
+namespace WpfApp1.Pages
 {
     /// <summary>
     /// Логика взаимодействия для ProfilePage.xaml
@@ -23,6 +23,11 @@ namespace KinoteatrKristishkin.Pages
         public ProfilePage()
         {
             InitializeComponent();
+        }
+
+        private void Back_click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.GoBack();
         }
     }
 }
