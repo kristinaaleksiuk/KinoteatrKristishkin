@@ -12,15 +12,17 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using WpfApp1;
 
 namespace KinoteatrKristishkin
 {
- 
+
     public partial class MainWindow : Window
     {
         public MainWindow()
         {
             InitializeComponent();
+            Goool.MW = (MainWindow)Window.GetWindow(this);
 
         }
 
