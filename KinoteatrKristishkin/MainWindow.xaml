@@ -18,3 +18,4 @@
         <TextBlock x:Name="User_information" Height="50" Margin="10,25,-10,-25" Grid.Row="2" TextAlignment="Center"></TextBlock>
     </Grid>
 </Window>
+ 

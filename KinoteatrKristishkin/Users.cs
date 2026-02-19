@@ -14,6 +14,11 @@ namespace KinoteatrKristishkin
     
     public partial class Users
     {
+        public Users()
+        {
+            this.Ticket = new HashSet<Ticket>();
+        }
+    
         public int ID { get; set; }
         public string Login { get; set; }
         public string Passworg { get; set; }
@@ -21,6 +26,6 @@ namespace KinoteatrKristishkin
         public string email { get; set; }
         public System.DateTime birthday { get; set; }
     
-        public virtual Seans Seans { get; set; }
+        public virtual ICollection<Ticket> Ticket { get; set; }
     }
 }

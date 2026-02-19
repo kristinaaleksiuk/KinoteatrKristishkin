@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace WpfApp1
+namespace KinoteatrKristishkin.Pages
 {
     static internal class SelectedSeans
     {
@@ -19,8 +19,15 @@ namespace WpfApp1
             kinozal_id = zal;
             Date = date;
             Start = time;
+
+        }
+
+        public static Film getfilm()
+        {
+            Film f = Core.Context.Seans.First(s => s.ID == seansID).Film;
+            return f;
         }
     }
-    
-    
+
+
 }

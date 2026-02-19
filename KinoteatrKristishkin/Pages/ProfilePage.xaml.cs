@@ -12,8 +12,9 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using KinoteatrKristishkin;
 
-namespace WpfApp1.Pages
+namespace KinoteatrKristishkin.Pages
 {
     /// <summary>
     /// Логика взаимодействия для ProfilePage.xaml

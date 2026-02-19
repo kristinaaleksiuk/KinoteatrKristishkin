@@ -14,16 +14,21 @@ namespace KinoteatrKristishkin
     
     public partial class Seans
     {
+        public Seans()
+        {
+            this.Seans_Seat = new HashSet<Seans_Seat>();
+            this.Ticket = new HashSet<Ticket>();
+        }
+    
         public int ID { get; set; }
         public int Kinozal_ID { get; set; }
         public int Film_ID { get; set; }
         public System.DateTime StartTime { get; set; }
-        public System.DateTime Lenght { get; set; }
+        public System.TimeSpan Lenght { get; set; }
     
         public virtual Film Film { get; set; }
         public virtual Kinozal Kinozal { get; set; }
-        public virtual Seans_Seat Seans_Seat { get; set; }
-        public virtual Ticket Ticket { get; set; }
-        public virtual Users Users { get; set; }
+        public virtual ICollection<Seans_Seat> Seans_Seat { get; set; }
+        public virtual ICollection<Ticket> Ticket { get; set; }
     }
 }

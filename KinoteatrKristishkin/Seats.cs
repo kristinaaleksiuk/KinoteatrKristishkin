@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace WpfApp1
+namespace KinoteatrKristishkin.Pages
 {
     static internal class Seats
     {
@@ -41,11 +41,10 @@ namespace WpfApp1
             }
             catch
             {
-                MessageBox.Show("АААААААААААААААААААААААААААААААА ВСЕ СЛОМАЛОСЬ код ошибки: 001");
+                MessageBox.Show("Ваше место");
                 return false;
             }
         }
-
         static public void Add(int row, int number)
         {
             Seat sidenie = lst_seat.First(s => s.Number == number && s.Row == row);

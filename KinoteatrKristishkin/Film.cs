@@ -14,6 +14,12 @@ namespace KinoteatrKristishkin
     
     public partial class Film
     {
+        public Film()
+        {
+            this.Film_Genre = new HashSet<Film_Genre>();
+            this.Seans = new HashSet<Seans>();
+        }
+    
         public int ID { get; set; }
         public int Age_Rating_ID { get; set; }
         public decimal Rating { get; set; }
@@ -23,7 +29,7 @@ namespace KinoteatrKristishkin
         public string Description { get; set; }
     
         public virtual Age_Rating Age_Rating { get; set; }
-        public virtual Film_Genre Film_Genre { get; set; }
-        public virtual Seans Seans { get; set; }
+        public virtual ICollection<Film_Genre> Film_Genre { get; set; }
+        public virtual ICollection<Seans> Seans { get; set; }
     }
 }

@@ -1,4 +1,6 @@
-﻿using System;
+﻿using KinoteatrKristishkin;
+using KinoteatrKristishkin.Pages;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -15,9 +17,6 @@ using System.Windows.Shapes;
 
 namespace KinoteatrKristishkin.Pages
 {
-    /// <summary>
-    /// Логика взаимодействия для RegestrationPage.xaml
-    /// </summary>
     public partial class RegestrationPage : Page
     {
         public RegestrationPage()
@@ -25,7 +24,7 @@ namespace KinoteatrKristishkin.Pages
             InitializeComponent();
         }
 
-     private void Back_click(object sender, RoutedEventArgs e)
+        private void Back_click(object sender, RoutedEventArgs e)
         {
             NavigationService.GoBack();
         }
@@ -36,11 +35,30 @@ namespace KinoteatrKristishkin.Pages
             bool reg = User_reg.New_user(lg.Text, imia.Text, ps.Text, pocht.Text, (DateTime)birth.SelectedDate);
             if (reg)
             {
-                NavigationService.GoBack();
-                NavigationService.GoBack();
+                NavigationService.Navigate(new EnterPage());
+
             }
 
 
         }
     }
 }
+//{
+//        public RegestrationPage()
+//{
+//    InitializeComponent();
+//}
+
+//private void Back_click(object sender, RoutedEventArgs e)
+//{
+//    NavigationService.GoBack();
+//}
+
+//private void Button_Click(object sender, RoutedEventArgs e)
+//{
+//    NavigationService.Navigate(new Uri("/FilmPage.xaml", UriKind.Relative));
+//}
+
+//    }
+//}
+

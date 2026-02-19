@@ -14,9 +14,14 @@ namespace KinoteatrKristishkin
     
     public partial class Age_Rating
     {
+        public Age_Rating()
+        {
+            this.Film = new HashSet<Film>();
+        }
+    
         public int ID { get; set; }
         public string Min_Age { get; set; }
     
-        public virtual Film Film { get; set; }
+        public virtual ICollection<Film> Film { get; set; }
     }
 }

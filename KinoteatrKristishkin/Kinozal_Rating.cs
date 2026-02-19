@@ -14,10 +14,15 @@ namespace KinoteatrKristishkin
     
     public partial class Kinozal_Rating
     {
+        public Kinozal_Rating()
+        {
+            this.Kinozal = new HashSet<Kinozal>();
+        }
+    
         public int ID { get; set; }
         public string Category { get; set; }
-        public int Ticket_Price { get; set; }
+        public decimal Ticket_Price { get; set; }
     
-        public virtual Kinozal Kinozal { get; set; }
+        public virtual ICollection<Kinozal> Kinozal { get; set; }
     }
 }

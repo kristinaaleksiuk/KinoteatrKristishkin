@@ -12,7 +12,6 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
-
 namespace KinoteatrKristishkin.Pages
 {
     /// <summary>
@@ -73,7 +72,10 @@ namespace KinoteatrKristishkin.Pages
                 NavigationService.Navigate(new EnterPage());
             }
         }
-
+        private void Zal_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new FirstZalPage());
+        }
         private void ListBox_FilmsCatalog_MouseDoubleClick(object sender, MouseButtonEventArgs e)
         {
             Film item = ListBox_FilmsCatalog.SelectedItem as Film;

@@ -6,9 +6,12 @@
       xmlns:local="clr-namespace:KinoteatrKristishkin.Pages"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="RegestrationPage">
+      Title="RegestrationPage" VerticalAlignment="Center" Foreground="#FF810D7A">
     
-    <Grid>
+    <Grid OpacityMask="#FFFFFCFC" Margin="10,2,10,0">
+        <Grid.Background>
+            <ImageBrush ImageSource="/Images/кино.png" Stretch="None" TileMode="None"/>
+        </Grid.Background>
         <Grid.RowDefinitions>
             <RowDefinition Height="50"/>
             <RowDefinition Height="*"/>
@@ -32,7 +35,7 @@
         <TextBox x:Name="ps" Grid.Row="2" Grid.Column="1" Height="50" Width="230" HorizontalAlignment="Left" />
         <TextBlock Grid.Row="3" Text="Укажите почту" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="10"></TextBlock>
         <TextBox x:Name="pocht" Grid.Row="3" Grid.Column="1" Height="50" Width="230" HorizontalAlignment="Left"/>
-        <TextBlock Grid.Row="4" Text="Укажите имя:" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="10"></TextBlock>
+        <TextBlock Grid.Row="4" Text="Укажите ваше имя:" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="10"></TextBlock>
         <TextBox x:Name="imia" Grid.Row="4" Grid.Column="1" Height="50" Width="230" HorizontalAlignment="Left"/>
         <TextBlock Grid.Row="5" Text="Укажите дату рождения:" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="10"></TextBlock>
         <DatePicker x:Name="birth" Grid.Row="5" Grid.Column="1" Width="230" VerticalAlignment="Center" HorizontalAlignment="Left"></DatePicker>

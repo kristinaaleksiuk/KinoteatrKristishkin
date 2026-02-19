@@ -13,10 +13,10 @@ namespace KinoteatrKristishkin
     using System.Data.Entity;
     using System.Data.Entity.Infrastructure;
     
-    public partial class KinoteatrEntities : DbContext
+    public partial class KinoteatrKristishkiEntities : DbContext
     {
-        public KinoteatrEntities()
-            : base("name=KinoteatrEntities")
+        public KinoteatrKristishkiEntities()
+            : base("name=KinoteatrKristishkiEntities")
         {
         }
     

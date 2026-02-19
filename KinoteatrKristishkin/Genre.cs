@@ -14,9 +14,14 @@ namespace KinoteatrKristishkin
     
     public partial class Genre
     {
+        public Genre()
+        {
+            this.Film_Genre = new HashSet<Film_Genre>();
+        }
+    
         public int ID { get; set; }
         public string Name { get; set; }
     
-        public virtual Film_Genre Film_Genre { get; set; }
+        public virtual ICollection<Film_Genre> Film_Genre { get; set; }
     }
 }

@@ -22,5 +22,6 @@ namespace KinoteatrKristishkin
     
         public virtual Seans Seans { get; set; }
         public virtual Seat Seat { get; set; }
+        public virtual Users Users { get; set; }
     }
 }

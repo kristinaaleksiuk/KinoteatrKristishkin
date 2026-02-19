@@ -8,6 +8,6 @@ namespace KinoteatrKristishkin
 {
     internal class Core
     {
-        public static KinoteatrEntities Context = new KinoteatrEntities(); 
+        public static KinoteatrKristishkiEntities Context = new KinoteatrKristishkiEntities(); 
     }
 }
